@@ -1,0 +1,1 @@
+The interface is not yet optimised for any other resolution than 1080p at 100% scale.
